@@ -1,2 +1,2 @@
-// This directory is generated from SQLite sources downloaded from https://sqlite.org/2026/sqlite-amalgamation-3540100.zip
-3.54.1
+// This directory is generated from SQLite sources downloaded from https://sqlite.org/2026/sqlite-amalgamation-3550000.zip
+3.55.0
