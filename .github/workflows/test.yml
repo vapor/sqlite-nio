@@ -12,8 +12,8 @@ jobs:
     if: ${{ !(github.event.pull_request.draft || false) }}
     permissions:
       contents: read
-    runs-on: ubuntu-latest
-    container: swift:6.3-noble
+    runs-on: ubuntu-24.04
+    container: swift:6.4-resolute
     steps:
       - name: Check out package
         uses: actions/checkout@v7
